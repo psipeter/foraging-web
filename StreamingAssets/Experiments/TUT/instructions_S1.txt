@@ -1,0 +1,10 @@
+Welcome
+
+Welcome to the Orchard! This world is filled with fruit bushes.
+
+Your **goal** is to gather **points** by harvesting fruit.
+In the main study, the more points you gather, the more ==money== you earn.
+
+Using the **controls** (below), walk up to a bush and harvest it.
+
+Press [Enter] to continue
